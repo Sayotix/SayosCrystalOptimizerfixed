@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sayoscrystaloptimizer",
+  "version": "${version}",
+  "name": "Sayo's Crystal Optimizer",
+  "description": "Client-seitige Crystal-PvP-Optimierungen ohne automatische Aktionen.",
+  "authors": ["Sayo"],
+  "environment": "client",
+  "entrypoints": { "client": ["de.sayo.crystaloptimizer.SayosCrystalOptimizer"] },
+  "mixins": ["sayoscrystaloptimizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

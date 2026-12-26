@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "de.sayo.crystaloptimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientLevelMixin",
+    "EndCrystalRendererMixin",
+    "KeyMappingMixin",
+    "MinecraftMixin",
+    "ParticleEngineMixin",
+    "PingDebugMonitorMixin",
+    "SoundEngineMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
