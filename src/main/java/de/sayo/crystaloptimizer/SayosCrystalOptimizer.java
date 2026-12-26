@@ -2,7 +2,8 @@ package de.sayo.crystaloptimizer;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import de.sayo.crystaloptimizer.config.ConfigManager;
-import de.sayo.crystaloptimizer.feature.CrystalBreakOptimizer;\nimport de.sayo.crystaloptimizer.feature.CrystalPlaceRepeater;
+import de.sayo.crystaloptimizer.feature.CrystalBreakOptimizer;
+import de.sayo.crystaloptimizer.feature.CrystalPlaceRepeater;
 import de.sayo.crystaloptimizer.feature.ExplosionOptimizer;
 import de.sayo.crystaloptimizer.feature.InputManager;
 import de.sayo.crystaloptimizer.feature.PingMonitor;
