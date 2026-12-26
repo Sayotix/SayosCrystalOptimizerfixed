@@ -10,7 +10,7 @@ jobs:
           if [ ! -f build.gradle ]; then unzip -o sayos-crystal-optimizer.zip; fi
       - uses: actions/setup-java@v5
         with:
-          java-version: '25'
+          java-version: '21'
           distribution: 'microsoft'
       - uses: gradle/actions/setup-gradle@v6
         with:
